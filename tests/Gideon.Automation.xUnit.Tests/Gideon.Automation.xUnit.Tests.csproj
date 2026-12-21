@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<IsPackable>false</IsPackable>
+		<IsTestProject>true</IsTestProject>
+	</PropertyGroup>
+	
+	<ItemGroup>
+		<PackageReference Include="Microsoft.NET.Test.Sdk" />
+		<PackageReference Include="FluentAssertions" />
+		<PackageReference Include="xunit" />
+		<PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+		<PackageReference Include="Reqnroll.xUnit" />
+		<PackageReference Include="Reqnroll.Autofac" />
+		<ProjectReference Include="..\Gideon.Automation.Bootstrap\Gideon.Automation.Bootstrap.csproj" />
+		<ProjectReference Include="..\Gideon.Automation.TestsData\Gideon.Automation.TestsData.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="Features\Default.Definition.cs">
+			<DependentUpon>Default.feature</DependentUpon>
+		</Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="environment.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+</Project>

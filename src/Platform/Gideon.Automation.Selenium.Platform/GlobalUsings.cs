@@ -1,0 +1,14 @@
+global using Gideon.Automation.Extensions.Enums;
+global using Gideon.Automation.Extensions.Retry;
+global using Gideon.Automation.Extensions.Waiters;
+global using OpenQA.Selenium;
+global using OpenQA.Selenium.Chrome;
+global using OpenQA.Selenium.Remote;
+global using Serilog;
+global using SeleniumExtras.PageObjects;
+global using System.Reflection;
+global using System.Collections;
+global using OpenQA.Selenium.Interactions;
+global using OpenQA.Selenium.Support.UI;
+global using WebDriver = Gideon.Automation.Selenium.Platform.Driver.WebDriver;
+global using System.Diagnostics;

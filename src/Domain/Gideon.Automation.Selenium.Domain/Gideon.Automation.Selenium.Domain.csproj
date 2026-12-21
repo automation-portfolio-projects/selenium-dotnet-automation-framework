@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Autofac" />
+    <PackageReference Include="Selenium.Support" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Domain\Gideon.Automation.Selenium.Model.Domain.csproj" />
+    <ProjectReference Include="..\..\Platform\Gideon.Automation.Selenium.Platform\Gideon.Automation.Selenium.Platform.csproj" />
+  </ItemGroup>
+</Project>

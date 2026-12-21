@@ -1,0 +1,12 @@
+{
+  "$schema": "https://xunit.github.io/schema/current/xunit.runner.schema.json",
+  "appDomain": "ifAvailable",
+  "diagnosticMessages": false,
+  "longRunningTestSeconds": 60,
+  "maxParallelThreads": 10,
+  "methodDisplay": "method",
+  "parallelizeAssembly": true,
+  "parallelizeTestCollections": true,
+  "preEnumerateTheories": true,
+  "shadowCopy": true
+}
