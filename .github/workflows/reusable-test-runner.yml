@@ -53,6 +53,13 @@ jobs:
         run: |
           ./scripts/ci/Run-Tests.ps1 -Category $env:TEST_CATEGORY -ResultsDirectory "$env:TESTRUN_ARTIFACTSDIR/test-results"
 
+      - name: Show test results in run summary
+        if: always()
+        shell: pwsh
+        run: |
+          ./scripts/ci/Get-TestSummary.ps1 -ReportPath "$env:TESTRUN_ARTIFACTSDIR/test-results/e2e.trx" |
+            Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY -Encoding utf8
+
       - name: Publish TRX test results
         if: always()
         uses: actions/upload-artifact@v6
