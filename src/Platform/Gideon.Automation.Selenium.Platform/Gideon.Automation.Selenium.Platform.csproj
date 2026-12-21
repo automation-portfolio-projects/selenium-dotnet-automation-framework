@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<ItemGroup>
+		<PackageReference Include="Autofac" />
+		<PackageReference Include="Selenium.Support" />
+		<PackageReference Include="Serilog" />
+		<ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Platform.Configuration\Gideon.Automation.Selenium.Model.Platform.Configuration.csproj" />
+		<ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Platform.WebDriver\Gideon.Automation.Selenium.Model.Platform.WebDriver.csproj" />
+		<ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Platform\Gideon.Automation.Selenium.Model.Platform.csproj" />
+		<ProjectReference Include="..\Gideon.Automation.Extensions\Gideon.Automation.Extensions.csproj" />
+		<ProjectReference Include="..\Gideon.Automation.Selenium.Platform.Configuration\Gideon.Automation.Selenium.Platform.Configuration.csproj" />
+	</ItemGroup>
+	
+	<ItemGroup>
+		<None Update="environments.json">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+</Project>

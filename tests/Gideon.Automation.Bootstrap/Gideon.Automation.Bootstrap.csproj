@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Serilog.Sinks.File" />
+    <PackageReference Include="Autofac" />
+    <ProjectReference Include="..\..\src\Domain\Gideon.Automation.Selenium.Domain\Gideon.Automation.Selenium.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Platform\Gideon.Automation.Selenium.Platform.Configuration\Gideon.Automation.Selenium.Platform.Configuration.csproj" />
+    <ProjectReference Include="..\..\src\Platform\Gideon.Automation.Selenium.Platform\Gideon.Automation.Selenium.Platform.csproj" />
+  </ItemGroup>
+</Project>

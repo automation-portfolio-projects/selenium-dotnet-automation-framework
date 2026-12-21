@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="src/Domain/Gideon.Automation.Selenium.Domain/Gideon.Automation.Selenium.Domain.csproj" Id="9d6f3da5-0d5b-4c5b-9bde-9a959f460e2c" />
+  </Folder>
+  <Folder Name="/Model/">
+    <Project Path="src/Model/Gideon.Automation.Selenium.Model.Domain/Gideon.Automation.Selenium.Model.Domain.csproj" Id="f7124cbc-57c4-43f6-820d-76baaab57e5c" />
+    <Project Path="src/Model/Gideon.Automation.Selenium.Model.Platform.Configuration/Gideon.Automation.Selenium.Model.Platform.Configuration.csproj" />
+    <Project Path="src/Model/Gideon.Automation.Selenium.Model.Platform.WebDriver/Gideon.Automation.Selenium.Model.Platform.WebDriver.csproj" />
+    <Project Path="src/Model/Gideon.Automation.Selenium.Model.Platform/Gideon.Automation.Selenium.Model.Platform.csproj" />
+  </Folder>
+  <Folder Name="/Platform/">
+    <Project Path="src/Platform/Gideon.Automation.Extensions/Gideon.Automation.Extensions.csproj" />
+    <Project Path="src/Platform/Gideon.Automation.Selenium.Platform.Configuration/Gideon.Automation.Selenium.Platform.Configuration.csproj" />
+    <Project Path="src/Platform/Gideon.Automation.Selenium.Platform.WebDriver/Gideon.Automation.Selenium.Platform.WebDriver.csproj" />
+    <Project Path="src/Platform/Gideon.Automation.Selenium.Platform/Gideon.Automation.Selenium.Platform.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/Gideon.Automation.Bootstrap/Gideon.Automation.Bootstrap.csproj" />
+    <Project Path="tests/Gideon.Automation.TestsData/Gideon.Automation.TestsData.csproj" />
+    <Project Path="tests/Gideon.Automation.xUnit.Tests/Gideon.Automation.xUnit.Tests.csproj" />
+  </Folder>
+</Solution>

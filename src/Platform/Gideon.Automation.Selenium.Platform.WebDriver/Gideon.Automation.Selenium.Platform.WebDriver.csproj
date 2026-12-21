@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Selenium.WebDriver" />
+    <ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Platform.WebDriver\Gideon.Automation.Selenium.Model.Platform.WebDriver.csproj" />
+  </ItemGroup>
+</Project>

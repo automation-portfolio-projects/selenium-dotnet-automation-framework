@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+    <PackageReference Include="Newtonsoft.Json" />
+    <ProjectReference Include="..\..\Model\Gideon.Automation.Selenium.Model.Platform.Configuration\Gideon.Automation.Selenium.Model.Platform.Configuration.csproj" />
+    <None Update="default.runsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

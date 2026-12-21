@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Local search</title>
+<form><input aria-label="Search" class="lst Ucigb"></form>
+<section id="search"></section>
+<script>
+  const form = document.querySelector('form');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const title = 'Selenium WebDriver';
+    if (title.includes(form.elements[0].value)) {
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      document.querySelector('#search').append(heading);
+    }
+    form.hidden = true;
+  });
+</script>
+</html>
