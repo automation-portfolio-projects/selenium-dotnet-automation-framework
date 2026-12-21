@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<IsPackable>false</IsPackable>
@@ -23,6 +23,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <None Update="xunit.runner.json;Fixtures/search.html" CopyToOutputDirectory="PreserveNewest" />
 	  <None Update="environment.json">
 	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 	  </None>

@@ -4,7 +4,7 @@ using Gideon.Automation.Selenium.Model.Domain.Search;
 
 namespace Gideon.Automation.xUnit.Tests.Features;
 
-[Binding, Scope(Feature = "Default")]
+[Binding, Scope(Tag = "Google")]
 public class DefaultDefinition(
 	ISearchSteps searchSteps,
 	ISearchResultsSteps searchResultsSteps) : DefinitionBase

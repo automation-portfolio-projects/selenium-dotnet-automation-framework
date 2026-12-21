@@ -116,12 +116,11 @@ public sealed class WebDriver(
 		options.AddArgument("--disable-extensions");
 		options.AddArguments("--window-size=1920,1080");
 		options.AddArgument("disable-infobars");
-		options.AddArgument("no-sandbox");
 		options.AddArgument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36 FGE5GDWER1XZOPIMLW8OE");
 		options.AddUserProfilePreference("credentials_enable_service", false);
 		options.SetLoggingPreference(LogType.Client, LogLevel.All);
 		var isHeadless = Environment.GetEnvironmentVariable("testrun.chrome.headless");
-		if (bool.TryParse(isHeadless, out _))
+		if (bool.TryParse(isHeadless, out var headless) && headless)
 		{
 			options.AddArgument("--headless");
 			_logger.Information($"Headless parameter has {isHeadless} value.");
@@ -150,7 +149,7 @@ public sealed class WebDriver(
 		var chromeOptions = GetChromeOptions();
 		var chromeService = ChromeDriverService.CreateDefaultService();
 		chromeService.EnableVerboseLogging = true;
-		chromeService.LogPath = $"{AppDomain.CurrentDomain.BaseDirectory}/Logs/chrome_client_logs_{DateTime.UtcNow:yyyy_MM_dd_hh_mm_ss}.txt";
+		chromeService.LogPath = $"{AppDomain.CurrentDomain.BaseDirectory}/Logs/chrome_client_logs_{DateTime.UtcNow:yyyy_MM_dd_HH_mm_ss}_{_sessionId:N}.txt";
 		var driver = new ChromeDriver(
 			chromeService,
 			chromeOptions,

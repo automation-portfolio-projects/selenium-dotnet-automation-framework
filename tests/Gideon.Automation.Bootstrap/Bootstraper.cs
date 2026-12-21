@@ -17,7 +17,7 @@ public class Bootstraper
 		var configurationRoot = configurationBuilder.Build();
 		Builder.Register<ILogger>((c, p) => new LoggerConfiguration()
 			.WriteTo.File(
-				$"Logs/log_{DateTime.UtcNow:yyyy_MM_dd_hh_mm_ss}.txt",
+				$"Logs/log_{DateTime.UtcNow:yyyy_MM_dd_HH_mm_ss}_{Guid.NewGuid():N}.txt",
 				LogEventLevel.Verbose,
 				"{Timestamp:dd-MM-yyyy HH:mm:ss.fff} [{Level:u3}] {Message:lj}{NewLine}{Exception}")
 			.CreateLogger())

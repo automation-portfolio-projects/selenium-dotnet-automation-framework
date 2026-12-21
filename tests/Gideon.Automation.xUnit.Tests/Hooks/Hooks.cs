@@ -6,13 +6,10 @@ namespace Gideon.Automation.xUnit.Tests.Hooks;
 
 [Binding]
 public sealed class CommonHooks(
-	FeatureContext featureContext,
 	ILogger logger,
 	IWebDriver webDriver,
 	IEnvironmentConfiguration environmentConfiguration)
 {
-	private static string _featureTitle;
-	private readonly FeatureContext _featureContext = featureContext;
 	private readonly ILogger _logger = logger;
 	private readonly IWebDriver _webDriver = webDriver;
 	private readonly IEnvironmentConfiguration _environmentConfiguration = environmentConfiguration;
@@ -61,11 +58,6 @@ public sealed class CommonHooks(
 		{
 			_environmentConfiguration.HostUri = ciEnvHostUri;
 			_logger.Information($"_environmentConfiguration.HostUri: {_environmentConfiguration.HostUri}");
-		}
-
-		if (string.IsNullOrEmpty(_featureTitle) || _featureTitle != _featureContext.FeatureInfo.Title)
-		{
-			_featureTitle = _featureContext.FeatureInfo.Title;
 		}
 	}
 }

@@ -11,10 +11,7 @@ namespace Gideon.Automation.Selenium.Platform.Autofac;
 
 public class SeleniumPlatformModule : AutofacModule
 {
-	private static IConfigurationRoot _configurationRoot;
-	private static IConfigurationRoot ConfigurationRoot
-			=> _configurationRoot
-			??= GetConfigurationBuilder().Build();
+	private static IConfigurationRoot ConfigurationRoot { get; } = GetConfigurationBuilder().Build();
 
 	protected override void Load(ContainerBuilder builder)
 	{
