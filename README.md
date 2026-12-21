@@ -59,4 +59,6 @@ The [xUnit runner settings](tests/Gideon.Automation.xUnit.Tests/xunit.runner.jso
 
 [PR validation](.github/workflows/pr-validation.yml) runs on pull requests and pushes to `develop` and `main`. [Manual test execution](.github/workflows/test-execution.yml) lets reviewers choose a category. Both call the [reusable runner](.github/workflows/reusable-test-runner.yml) to build Release, run headless Chrome and upload available TRX reports for 14 days.
 
+Open **Actions > workflow run > Summary** to see totals, status and duration for each test, including failed runs. Download the `test-results-<category>` artifact for the full TRX report.
+
 The [quality gate](scripts/ci/Assert-TestResults.ps1) rejects missing reports, empty runs, skipped tests and failures. Run `./scripts/ci/Test-QualityGate.ps1` to exercise the gate without launching a browser.

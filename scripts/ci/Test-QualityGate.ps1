@@ -29,6 +29,22 @@ try {
         }
         Write-Host "Verified quality gate case: $($case.Name)"
     }
+
+    $summaryScript = Join-Path $PSScriptRoot 'Get-TestSummary.ps1'
+    $path = Join-Path $directory 'summary.trx'
+    if ((& $summaryScript $path | Out-String) -notmatch 'No TRX report') { throw 'Missing report check failed.' }
+    @"
+<TestRun xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Results>
+    <UnitTestResult testName="A|B" outcome="Failed" duration="00:00:08.9100000" />
+    <UnitTestResult testName="C" outcome="NotExecuted" />
+  </Results>
+</TestRun>
+"@ | Set-Content -LiteralPath $path
+    $summary = & $summaryScript $path | Out-String
+    foreach ($expected in '1 failed', '1 skipped', 'A&#124;B', '8.91 s', 'Skipped') {
+        if (-not $summary.Contains($expected)) { throw "Test summary missing $expected" }
+    }
 } finally {
     Remove-Item -LiteralPath $directory -Recurse -Force
 }
